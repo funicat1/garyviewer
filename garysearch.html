@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center">
+        <h1><i>GARY SEARCH</i></h1>
+        <input id="search"><button onclick="window.location.href='/pages/gary'+document.getElementById('search').value">Go!</button><br>
+        <a id="previewlink"><img id="preview" src="/gary526.jpg" width="256px"></a>
+        <script>
+document.getElementById("search").onkeyup = function() {
+    if (this.value == "") {
+        document.getElementById("preview").src = "/gary526.jpg";
+        document.getElementById("previewlink").href = "/pages/gary526";
+    } else {
+        document.getElementById("preview").src = "/gary" + this.value + ".jpg";
+        document.getElementById("previewlink").href = "/pages/gary" + this.value;
+    }
+};
+        </script>
+    </div>
+    
+</body>
+</html>
